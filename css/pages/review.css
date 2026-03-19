@@ -1,0 +1,60 @@
+/*
+  File: medipredict/css/pages/review.css
+  Purpose: Styles for review summary and final analyze actions.
+  Author: [Author Name]
+*/
+
+/* Review page */
+.review-container {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.review-card {
+  padding: var(--space-lg);
+  display: grid;
+  gap: var(--space-md);
+}
+
+.review-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.review-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.review-hint {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.review-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}
+
+.btn-analyze.loading {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 768px) {
+  .review-actions {
+    flex-direction: column-reverse;
+  }
+
+  .review-actions button {
+    width: 100%;
+  }
+}

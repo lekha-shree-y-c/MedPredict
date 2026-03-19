@@ -1,0 +1,184 @@
+/*
+  File: medipredict/css/pages/chat.css
+  Purpose: Styles for chatbot container, message bubbles, typing indicator, and input area.
+  Author: [Author Name]
+*/
+
+/* Chat UI layout */
+.chat-main {
+  min-height: 100vh;
+  display: grid;
+  align-content: center;
+}
+
+.chat-wrapper {
+  width: min(860px, 100%);
+  height: min(80vh, 760px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  overflow: hidden;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-md);
+}
+
+.bot-avatar {
+  width: 42px;
+  height: 42px;
+  position: relative;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  display: grid;
+  place-items: center;
+}
+
+.online-dot {
+  position: absolute;
+  right: -2px;
+  bottom: -2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-success);
+  border: 2px solid #fff;
+}
+
+.bot-info {
+  margin-left: var(--space-sm);
+  margin-right: auto;
+}
+
+.bot-status {
+  color: var(--color-text-secondary);
+  font-size: 13px;
+}
+
+.close-chat-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.chat-messages {
+  padding: var(--space-md);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.message {
+  display: flex;
+  gap: var(--space-sm);
+  max-width: 88%;
+  animation: messagePop 0.25s ease forwards;
+}
+
+.user-message {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.avatar-sm {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+}
+
+.message-bubble {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+}
+
+.user-message .message-bubble {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.chat-input-area {
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-md);
+}
+
+.input-wrapper {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-sm);
+  align-items: end;
+}
+
+#chatInput {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  resize: none;
+  line-height: 1.4;
+  max-height: 140px;
+}
+
+.send-btn {
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  cursor: pointer;
+}
+
+.typing-indicator .message-bubble {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.typing-indicator span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-text-secondary);
+  animation: typingBounce 0.8s ease infinite;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.input-hint {
+  margin-top: 6px;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .chat-main,
+  .chat-wrapper {
+    width: 100%;
+    height: 100vh;
+    max-height: none;
+  }
+
+  .chat-wrapper {
+    border-radius: 0;
+  }
+
+  .message {
+    max-width: 96%;
+  }
+}

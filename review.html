@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedPredict | Review</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/medical-favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="review">
+    <div class="body-background" aria-hidden="true">
+      <div class="floating-element pill"></div>
+      <div class="floating-element capsule"></div>
+      <div class="floating-element cross"></div>
+      <div class="floating-element pill"></div>
+      <div class="floating-element capsule"></div>
+      <div class="floating-element cross"></div>
+    </div>
+    <aside class="sidebar" aria-label="Primary sidebar">
+      <div class="sidebar-inner">
+        <div class="sidebar-head">
+          <a class="logo" href="index.html"><i class="fas fa-heart-pulse"></i><span class="logo-text">MedPredict</span></a>
+          <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Toggle sidebar">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="index.html"><i class="fas fa-house"></i><span class="nav-text">Home</span></a></li>
+            <li><a href="symptom.html" class="active"><i class="fas fa-stethoscope"></i><span class="nav-text">Symptoms</span></a></li>
+            <li><a href="report.html"><i class="fas fa-chart-line"></i><span class="nav-text">Report</span></a></li>
+            <li><a href="chat.html"><i class="fas fa-user-doctor"></i><span class="nav-text">Chat</span></a></li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <main>
+      <section class="container page-shell card">
+        <h1><i class="fas fa-clipboard-check section-icon"></i> Review Your Symptoms</h1>
+        <div class="card">
+          <h2><i class="fas fa-list-check section-icon"></i> Selected Symptoms</h2>
+          <div id="reviewSymptoms" class="tag-list" aria-live="polite"></div>
+        </div>
+        <div class="actions-row">
+          <a class="button ghost" href="symptom.html"><i class="fas fa-arrow-left"></i> Back</a>
+          <a class="button" href="loading.html"><i class="fas fa-wave-square"></i> Analyze Symptoms</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-text">© MedPredict</div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

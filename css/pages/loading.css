@@ -1,0 +1,111 @@
+/*
+  File: medipredict/css/pages/loading.css
+  Purpose: Styles for processing animations, progress steps, and loading text.
+  Author: [Author Name]
+*/
+
+/* Loading screen */
+.loading-screen {
+  min-height: 100vh;
+  display: grid;
+  align-content: center;
+  gap: var(--space-lg);
+}
+
+.loading-animation-wrapper {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-md);
+}
+
+.dna-helix {
+  width: min(220px, 70vw);
+  height: 320px;
+}
+
+.strand {
+  fill: none;
+  stroke-width: 4;
+  animation: dnaStrand 2.5s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.strand-2 {
+  animation-delay: 0.5s;
+}
+
+.rung {
+  stroke-width: 2;
+  opacity: 0.35;
+}
+
+.pulse-line {
+  width: min(580px, 96vw);
+  height: 90px;
+}
+
+.ecg-line {
+  stroke-dasharray: 820;
+  stroke-dashoffset: 820;
+}
+
+.loading-text-block {
+  text-align: center;
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.loading-headline {
+  min-height: 1.4em;
+}
+
+.loading-dots {
+  display: inline-flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.loading-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  animation: typingBounce 0.8s infinite;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.loading-steps {
+  width: min(500px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: 10px;
+}
+
+.step-item {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+}
+
+.step-item.pending {
+  color: var(--color-text-secondary);
+}
+
+.step-item.done {
+  border-color: rgba(52, 168, 83, 0.5);
+  color: var(--color-success);
+}
+
+@media (max-width: 768px) {
+  .loading-screen {
+    padding-top: var(--space-lg);
+  }
+}

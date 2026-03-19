@@ -1,0 +1,118 @@
+/*
+  File: medipredict/css/pages/results.css
+  Purpose: Styles for analysis results cards, placeholders, probability bars, and actions.
+  Author: [Author Name]
+*/
+
+/* Results page */
+.results-container {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.results-header,
+.prediction-card,
+.probability-section,
+.matched-symptoms,
+.treatment-section,
+.disclaimer {
+  padding: var(--space-lg);
+}
+
+.results-badge,
+.card-label {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background: rgba(26, 115, 232, 0.08);
+  color: var(--color-primary-dark);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.results-subtitle {
+  color: var(--color-text-secondary);
+}
+
+.disease-name {
+  margin-top: 8px;
+  min-height: 1.5em;
+}
+
+.placeholder-text {
+  color: var(--color-text-muted);
+}
+
+.severity-badge {
+  margin-top: var(--space-sm);
+  min-height: 28px;
+}
+
+.probability-list {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.probability-row {
+  display: grid;
+  grid-template-columns: 1fr minmax(120px, 2fr) auto;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.prob-bar-wrapper {
+  width: 100%;
+  background: rgba(26, 115, 232, 0.08);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  height: 10px;
+}
+
+.prob-bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  animation: progressFill 1s ease forwards;
+}
+
+.matched-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.treatment-content {
+  color: var(--color-text-secondary);
+}
+
+.disclaimer {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-sm);
+  align-items: start;
+  font-size: 14px;
+}
+
+.results-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.btn-download.downloading {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .probability-row {
+    grid-template-columns: 1fr;
+  }
+
+  .results-actions {
+    flex-direction: column;
+  }
+
+  .results-actions button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,193 @@
+/*
+  File: medipredict/css/components.css
+  Purpose: Shared reusable components such as navigation, cards, chips, buttons, and modal.
+  Author: [Author Name]
+*/
+
+/* Shared card and section blocks */
+.section-card {
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+}
+
+.navbar {
+  position: sticky;
+  top: var(--space-md);
+  z-index: var(--z-float);
+  width: min(1100px, 92vw);
+  margin: var(--space-md) auto 0;
+  padding: var(--space-md) var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.brand-logo {
+  width: 28px;
+  height: 28px;
+  color: var(--color-primary);
+}
+
+.brand-name {
+  font-weight: 700;
+  font-family: var(--font-display);
+  letter-spacing: 0.2px;
+}
+
+.lang-selector {
+  display: inline-flex;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.75);
+  padding: 2px;
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  border-radius: var(--radius-full);
+  min-width: 40px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.lang-btn.active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.btn-secondary,
+.btn-accent {
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  padding: 12px 24px;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-primary-dark);
+  border: 1px solid var(--color-border);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-1px);
+}
+
+.btn-accent {
+  background: linear-gradient(135deg, var(--color-accent), var(--color-primary));
+  color: #fff;
+}
+
+.error-msg {
+  color: var(--color-danger);
+  min-height: 24px;
+  margin-top: var(--space-sm);
+  font-size: 14px;
+}
+
+.back-btn {
+  border: none;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--color-primary-dark);
+  border-radius: var(--radius-full);
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.step-indicator {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.count-badge {
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: var(--radius-full);
+  padding: 2px 8px;
+  font-size: 12px;
+  margin-left: 6px;
+}
+
+.chip {
+  border: 1px solid var(--color-border);
+  background: #fff;
+  border-radius: var(--radius-full);
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.chip:hover {
+  transform: translateY(-1px);
+  border-color: var(--color-primary);
+}
+
+.empty-placeholder,
+.empty-hint {
+  color: var(--color-text-muted);
+  font-size: 14px;
+}
+
+/* Modal component */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 20, 40, 0.35);
+  display: none;
+  place-items: center;
+  z-index: var(--z-modal);
+}
+
+.modal-overlay.open {
+  display: grid;
+}
+
+.modal-content {
+  width: min(480px, 90vw);
+  background: #fff;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--glass-shadow);
+  padding: var(--space-lg);
+  display: grid;
+  gap: var(--space-md);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}
+
+/* Spinner helper */
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    width: 94vw;
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .brand-name {
+    font-size: 15px;
+  }
+}
